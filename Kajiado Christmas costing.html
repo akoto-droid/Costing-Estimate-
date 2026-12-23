@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kajiado Christmas costing</title>
+<meta name="claude:search" content="A food budget in Kenyan shillings for a six-day family Christmas menu, 22 to 27 December 2026. Tap an illustrated plate to see what each dish costs, and change the number of guests, the safety margin or any ingredient price to recalculate. Deep green, burgundy and gold; a menu costing sheet and shopping list.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+:root{color-scheme:light;--green:#1f4631;--cream:#f8f1df;--ink:#1c3427;--red:#75182b;--gold:#d9b35f;--brass:#80601a;--soft:#52604f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--green);color:var(--cream);font:18px/1.45 "Crimson Pro",Georgia,serif;overflow-x:clip;font-variant-numeric:lining-nums tabular-nums}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance;font-variant-numeric:lining-nums}
+p{margin:0}button,input{font:inherit;color:inherit}button{cursor:pointer}
+input{border:1px solid #a58b4c;border-radius:6px;background:#fffdf6;color:var(--ink);min-height:44px;padding:4px 8px;text-align:right}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.pill{min-height:46px;padding:8px 22px;border:0;border-radius:23px;background:var(--gold);color:#23301c;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{position:relative;text-align:center;padding:34px 16px 20px;overflow:hidden}
+header h1{font-size:clamp(34px,6vw,48px)}header>p{color:var(--gold);margin-top:6px}
+.sprig{position:absolute;top:-8px;width:clamp(84px,17vw,190px);height:auto;pointer-events:none}.l{left:-8px}.r{right:-8px;transform:scaleX(-1)}
+#tot{display:block;font:600 clamp(46px,10vw,76px)/1 "Cormorant Garamond",Georgia,serif;font-variant-numeric:lining-nums;margin:16px 0 4px}
+.set{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 26px;margin-top:16px}.set label{display:flex;align-items:center;gap:10px}.set input{width:84px}
+@media(max-width:480px){header{padding-top:62px}}
+</style>
+<header>
+<svg class="sprig l" viewBox="0 0 200 170" aria-hidden="true"><g id="sp"></g></svg>
+<svg class="sprig r" viewBox="0 0 200 170" aria-hidden="true"><use href="#sp"/></svg>
+<h1>What Christmas at the Table will cost</h1>
+<b id="tot"></b><p id="sub"></p>
+<div class="set"><label for="g">Guests <input id="g" type="number" min="1" max="500" inputmode="numeric"></label><label for="m">Safety margin % <input id="m" type="number" min="0" max="100" inputmode="numeric"></label></div>
+</header>
+<style>
+#days{max-width:1080px;margin:auto;padding:6px 16px 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#days button{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;border:0;padding:16px 12px 20px;background:var(--cream);color:var(--ink);border-radius:180px 180px 10px 10px;text-align:center;box-shadow:inset 0 0 0 6px var(--cream),inset 0 0 0 7px #c39c48;transition:transform .2s}
+#days button:hover{transform:translateY(-5px)}
+#days svg{display:block;width:74%;margin:14px auto 8px}
+#days b{font-size:17px;color:var(--red)}
+#days strong{font:600 clamp(24px,3.6vw,34px)/1.1 "Cormorant Garamond",Georgia,serif;font-variant-numeric:lining-nums;margin:2px 0 4px}
+#days small{font-size:16px;line-height:1.25}
+#days .xmas{background:var(--red);color:var(--cream);box-shadow:inset 0 0 0 6px var(--red),inset 0 0 0 7px var(--gold)}#days .xmas b{color:var(--gold)}
+@media(max-width:560px){#days{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+</style>
+<main id="days"></main>
+<style>
+.sum{background:var(--red);padding:36px 16px 40px}.in{max-width:820px;margin:auto}.sum h2,.list h2{font-size:36px;margin-bottom:12px}
+.sum dl{margin:0}.sum dl div{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid #ffffff30}.sum dd{margin:0;white-space:nowrap}.sum .big{font-weight:600;font-size:22px;color:#f6dfb4;border:0}
+.sum p{margin:12px 0 18px}
+.list{background:var(--cream);color:var(--ink);padding:38px 16px 48px}
+.list p{margin-bottom:14px;max-width:66ch}
+.list table{width:100%;border-collapse:collapse}.list th{text-align:right;font-weight:600;padding:6px;border-bottom:2px solid #a58b4c}.list th:first-child,.list td:first-child{text-align:left;padding-left:0}
+.list td{padding:7px 6px;border-bottom:1px solid #dccb9d;text-align:right}.list td:nth-child(2),.list td:last-child{white-space:nowrap}
+.list td small{display:block;font-size:14px;color:var(--soft);line-height:1.2}.list a{color:inherit}.list .est{color:var(--red)}
+.list input{width:88px}.list .ch{border:2px solid var(--red)}
+#reset{margin-top:18px}
+@media(max-width:560px){.list table{font-size:16px}.list input{width:70px;padding:4px 5px}.list td,.list th{padding-inline:4px}}
+</style>
+<section class="sum"><div class="in"><h2>The budget</h2><dl id="bud"></dl>
+<p>Covers food and cooking gas only. Transport, cooks’ wages, tents or chairs, drinking water, sodas and disposables are not included.</p>
+<button class="pill" id="copy">Copy summary</button></div></section>
+<section class="list"><div class="in"><h2>Shopping list and prices</h2>
+<p>Quantities cover all six days. Change any price to what your market or supplier charges and everything above updates. Changes are kept on this device only. Dish costs are rounded to the shilling, so this list can differ from the budget by a few shillings. Items marked “Estimate” have no published price behind them.</p>
+<table><thead><tr><th>Item</th><th>Need</th><th>Price</th><th>Cost</th></tr></thead><tbody id="tb"></tbody></table>
+<button class="pill" id="reset">Restore original prices and guests</button></div></section>
+<style>
+dialog{width:min(900px,calc(100% - 20px));max-width:none;max-height:calc(100% - 20px);padding:0;border:0;border-radius:12px;background:var(--cream);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#0b1e14cc}dialog[open]{animation:up .25s ease-out}@keyframes up{from{transform:translateY(24px);opacity:0}}
+.top{background:var(--green);color:var(--cream);text-align:center;padding:22px 60px 20px}.xm .top{background:var(--red)}
+.top p{color:#f0cf86}.top h2{font-size:clamp(38px,8vw,54px);margin:4px 0}
+.bar{position:sticky;top:0;height:0;z-index:2;text-align:right}
+#x{width:44px;height:44px;margin:10px;border:0;border-radius:50%;background:var(--cream);color:var(--ink);font-size:26px;line-height:1;box-shadow:0 1px 5px #0006}
+.meals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.meals section{padding:24px clamp(18px,3.5vw,32px)}.meals section+section{background:#f0e4c6}
+.meals h3 span{flex:none}.meals h3{font-size:32px;display:flex;justify-content:space-between;gap:12px;padding-bottom:10px}
+.meals ul{list-style:none;margin:0;padding:0}.meals li{padding:9px 0;border-top:1px solid #cfb67c}
+.meals li b{display:flex;justify-content:space-between;gap:14px;font-weight:600;line-height:1.25}.meals li i{flex:none;font-style:normal;white-space:nowrap}
+.meals li span{display:block;font-size:16px;line-height:1.3;color:var(--soft)}
+.gas{padding:16px 22px;text-align:center;border-top:1px solid #cfb67c}
+nav{display:flex;justify-content:space-between;gap:10px;padding:0 16px 18px}nav button{min-height:46px;padding:6px 18px;border:0;border-radius:23px;background:var(--green);color:var(--cream)}nav button:disabled{visibility:hidden}
+@media(max-width:600px){.meals{grid-template-columns:minmax(0,1fr)}}
+</style>
+<dialog id="dlg" aria-labelledby="dt"><div class="bar"><button id="x" aria-label="Close costing">×</button></div><div id="body"></div><nav><button id="prev"></button><button id="next"></button></nav></dialog>
+<script>{
+const $=i=>document.getElementById(i),dlg=$('dlg');
+const KN=['KNBS, Nov 2026','https://www.knbs.or.ke/wp-content/uploads/2026/11/Kenya-Consumer-Price-Indices-and-Inflation-Rates-November-2026.pdf'],KS=['KNBS, Sept 2026','https://www.knbs.or.ke/wp-content/uploads/2026/09/Kenya-Consumer-Price-Indices-and-Inflation-Rates-September-2026.pdf'],W=['Wapishi Nairobi, Nov 2026','https://info.wapishi.online/prices/'],CF=u=>['Carrefour Kenya','https://www.carrefour.ke/mafken/en/'+u],E=0;
+// key:[name, unit, KSh per unit, source]
+const P={
+mutton:['Mutton or lamb, on the bone','kg',900,['Kamundia Butchery, Nairobi','https://kamundiabutchery.co.ke/whole-goat']],
+beef:['Beef with bones','kg',792,KN],
+mince:['Beef mince','kg',712,['Carrefour, Aug 2026','https://world-prices.com/en/kenya/prices/shops']],
+chicken:['Whole broiler chicken','kg',400,['Wapishi (Kenchic), Nov 2026','https://info.wapishi.online/chicken-prices-kenya/']],
+fish:['Whole tilapia','kg',600,['White Meat Depot, Nairobi','https://www.whitemeatdepot.co.ke/tilapia-fish-nairobi']],
+sausage:['Beef sausages','kg',729,CF('beef/farmers-c-valu-pack-beef-sausage1kg/p/40473')],
+egg:['Eggs','tray of 30',504,CF('c/FKEN1630400')],
+rice:['Long grain rice','kg',154,['Carrefour, Aug 2026','https://world-prices.com/en/kenya/prices/shops']],
+arice:['Aromatic rice','kg',223,['Carrefour, Aug 2026','https://world-prices.com/en/kenya/prices/shops']],
+flour:['Wheat flour','kg',94,KN],maizef:['Maize flour','kg',87,KN],
+uji:['Uji flour','kg',159,CF('c/FKEN1701360')],
+ndengu:['Ndengu','kg',195,CF('root-maf-category//food-cupboard/rice-pasta-pulses/pulses-grains-couscous/beans/amana-ndengu-1kg/p/44965')],
+beans:['Beans','kg',190,KN],
+coco:['Coconut milk','400 ml tin',278,CF('coconut-milk/kentaste-coconut-milk-400ml/p/3282')],
+maize:['Green maize','cob',59,CF('cabbage/green-maize-in-cob-each/p/202467')],
+sweet:['Sweet potatoes','kg',130,W],nduma:['Arrowroots','kg',129,W],
+potato:['Irish potatoes','kg',124,KN],tomato:['Tomatoes','kg',111,KN],onion:['Onions','kg',123,KN],
+sukuma:['Sukuma wiki','kg',122,KS],cabbage:['Cabbage','kg',85,KN],carrot:['Carrots','kg',65,W],pepper:['Green peppers','kg',120,W],
+garlic:['Garlic','kg',450,W],ginger:['Ginger','kg',250,W],dhania:['Coriander','bunch',30,W],rosemary:['Rosemary','bunch',30,W],chilli:['Green chilli','kg',130,W],lemon:['Lemons','kg',110,W],
+melon:['Watermelon','kg',60,W],pine:['Pineapples','piece',110,W],banana:['Sweet bananas','kg',130,W],mango:['Mangoes','kg',159,KN],
+bread:['Sliced bread','400 g loaf',65,E],
+milk:['Fresh milk','500 ml',69,KN],sugar:['Sugar','kg',163,KN],
+marg:['Margarine','kg',479,CF('c/FKEN1700104')],butter:['Butter','kg',1300,E],jam:['Mixed fruit jam','500 g jar',249,CF('c/FKEN1700305')],
+oil:['Cooking oil','litre',359,KS],
+tea:['Tea leaves','kg',700,E],coffee:['Instant coffee','100 g',450,E],spice:['Spices and salt','100 g mix',150,E],
+gas:['Cooking gas','13 kg refill',3133,['Capital FM, Nov 2025','https://allafrica.com/stories/202512220072.html']]};
+// Quantities are for 40 people
+const mand='flour 5,sugar .75,milk 2,oil 1.5',root='sweet 5,nduma 5',saus='sausage 2.5,oil .2',eggs='egg 2,tomato 1.5,onion 1,oil .3',
+chai='milk 12,tea .15,sugar 1',cof='milk 12,tea .1,coffee 1,sugar 1',uji='uji 1.5,sugar .5',samo='mince 3,flour 2.5,onion 1.5,dhania 2,oil 1.5,spice 1,tomato 1,chilli .1',
+fruit='melon 8,pine 5,banana 4',chap='flour 6,oil 1.2',cnd='ndengu 3,coco 4,tomato 1,onion 1,oil .3',suk='sukuma 6,onion 1,garlic .1,oil .3',kach='tomato 4,onion 2,dhania 3,lemon .5',toast='bread 8,butter .5';
+const D=[
+{id:'tue-22',day:'Tuesday 22',t:'Gathering In',b:[['Mandazis, margarine and jam',mand+',marg .5,jam 2'],['Boiled maize','maize 30,spice .2'],['Scrambled eggs',eggs+',dhania 1'],['Sausages',saus],['Sweet potatoes and arrowroots',root],['Tropical fruit platter',fruit],['Kenyan chai',chai],['Uji porridge',uji]],
+d:[['Spiced chicken stew','chicken 12,tomato 4,onion 2,garlic .3,ginger .2,dhania 3,oil .6,spice 1'],['Steamed rice','rice 5,oil .2'],['Coconut ndengu stew',cnd],['Sukuma wiki',suk],['Kachumbari',kach],['Seasonal fruit','melon 8,mango 4']]},
+{id:'wed-23',day:'Wednesday 23',t:'Under the Acacia',b:[['Samosas and dipping sauce (costed as beef)',samo],['Arrowroots and sweet potatoes',root],['Pan-fried eggs','egg 1.5,oil .4'],['Sausages with onions',saus+',onion 1'],['Buttered toast and bread',toast],['Tropical fruit platter',fruit],['Tea and coffee',cof],['Uji',uji]],
+d:[['Coconut fish curry','fish 12,coco 6,tomato 3,onion 2,garlic .3,ginger .2,dhania 3,oil .8,spice 1'],['Ugali','maizef 6'],['Creamy garlic sukuma wiki',suk+',garlic .1,milk 2'],['Cabbage and carrot sauté','cabbage 4,carrot 2,onion .5,oil .3,spice .3'],['Kachumbari',kach],['Pineapple and watermelon','pine 5,melon 8']]},
+{id:'thu-24',day:'Thursday 24',t:'Christmas Eve',b:[['Cardamom mandazis',mand+',spice .3'],['Boiled maize with butter','maize 30,butter .25,spice .2'],['Vegetable omelettes',eggs+',pepper 1'],['Sausages',saus],['Sweet potatoes and arrowroots',root],['Pineapple and watermelon','pine 5,melon 8'],['Kenyan chai',chai],['Porridge',uji]],
+d:[['Garlic and rosemary lamb wet fry','mutton 12,tomato 4,onion 3,garlic .4,ginger .3,rosemary 6,oil .6,spice 1'],['Chapatis',chap],['Vegetable and carrot rice','rice 5,carrot 1.5,pepper .5,onion .5,oil .4'],['Coconut ndengu',cnd],['Garlic sukuma wiki',suk+',garlic .1'],['Kachumbari',kach],['Fresh juice (costed as pineapple)','pine 12,sugar 1']]},
+{id:'fri-25',day:'Friday 25',t:'Christmas Day',b:[['Samosas and chilli dipping sauce (costed as beef)',samo+',chilli .1'],['Sweet potatoes and arrowroots',root],['Scrambled eggs',eggs],['Sausages',saus],['Buttered toast and bread',toast],['Tropical fruit platter',fruit],['Chai and coffee',cof],['Uji',uji+',milk 2']],
+d:[['Slow-cooked mutton biryani','mutton 13,arice 6,onion 5,tomato 3,garlic .5,ginger .4,dhania 4,oil 1.5,spice 3'],['Chapatis',chap],['Creamy coconut stew (costed with beans)','beans 3,coco 4,tomato 1,onion 1,oil .3'],['Garlic and lemon sukuma wiki',suk+',lemon .3'],['Kachumbari',kach],['Seasonal vegetables','carrot 3,potato 4,pepper 1,oil .4'],['Pineapple and watermelon platter','pine 5,melon 8'],['Tropical fruit salad','pine 4,melon 4,mango 4']]},
+{id:'sat-26',day:'Saturday 26',t:'Boxing Day',b:[['Mandazis',mand],['Boiled maize with butter','maize 30,butter .25,spice .2'],['Vegetable omelettes',eggs+',dhania 1'],['Sausages',saus],['Sweet potatoes and arrowroots',root],['Fresh fruit',fruit],['Kenyan tea',chai],['Uji',uji]],
+d:[['Beef stew','beef 10,carrot 2,potato 4,tomato 3,onion 2,garlic .2,dhania 2,oil .5,spice .5'],['Steamed rice','rice 4,oil .2'],['Chapatis',chap],['Beans or ndengu stew (costed as ndengu)','ndengu 3,tomato 1,onion 1,oil .3'],['Cabbage with carrots','cabbage 4,carrot 1.5,onion .5,oil .3'],['Sukuma wiki',suk],['Kachumbari',kach],['Seasonal fruit','melon 8,mango 4']]},
+{id:'sun-27',day:'Sunday 27',t:'Farewell Sunday',b:[['Samosas (costed as beef)',samo],['Sweet potatoes and arrowroots',root],['Scrambled eggs',eggs],['Sausages',saus],['Toasted bread and margarine','bread 8,marg .5'],['Fresh fruit platter',fruit],['Chai and coffee',cof],['Porridge',uji]],
+d:[['Beef pilau','beef 8,arice 6,onion 3,garlic .4,ginger .3,oil 1,spice 2'],['Chicken stew','chicken 8,tomato 3,onion 1.5,garlic .2,dhania 3,oil .4,spice .5'],['Chapatis',chap],['Ndengu or bean stew (costed as ndengu)','ndengu 3,tomato 1,onion 1,oil .3'],['Garlic sukuma wiki',suk+',garlic .1'],['Kachumbari',kach],['Tropical fruit salad','pine 5,melon 6,mango 4']]}];
+const GAS=.5;
+for(const d of D)for(const k of'bd')d[k]=d[k].map(([n,s])=>{const q={};for(const x of s.split(',')){const[a,b]=x.split(' ');q[a]=(q[a]||0)+ +b}return{n,q}});
+// Plates, drawn from above
+let seed=7;const R=(a,b)=>{seed=(seed*16807)%2147483647;return a+(b-a)*seed/2147483647};
+const spot=(cx,cy,r)=>{const a=R(0,6.283),q=r*Math.sqrt(R(0,1));return[(cx+q*Math.cos(a)).toFixed(1),(cy+q*Math.sin(a)).toFixed(1)]};
+const many=(n,cx,cy,r,f)=>Array.from({length:n},()=>f(...spot(cx,cy,r))).join('');
+const rice=(n,cx,cy,r,cs)=>many(n,cx,cy,r,(x,y)=>`<rect x="${x}" y="${y}" width="7" height="2.4" rx="1.2" fill="${cs[R(0,cs.length)|0]}" transform="rotate(${R(0,180)|0} ${x} ${y})"/>`);
+const herb=(n,cx,cy,r)=>many(n,cx,cy,r,(x,y)=>`<path d="M${x} ${y}q4-6 8 0q-4 6-8 0" fill="#3f8a45" transform="rotate(${R(0,360)|0} ${x} ${y})"/>`);
+const meat=(pts,c,h)=>pts.map(([x,y,a])=>`<g transform="translate(${x} ${y}) rotate(${a})"><path d="M-17 3C-19-12-4-15 7-12S21 2 15 10-14 16-17 3" fill="#0003" transform="translate(2 4)"/><path d="M-17 3C-19-12-4-15 7-12S21 2 15 10-14 16-17 3" fill="${c}"/><path d="M-11-3C-6-10 3-10 9-7" stroke="${h}" stroke-width="3" fill="none" stroke-linecap="round"/></g>`).join('');
+const pool=(c,d)=>`<circle cx="100" cy="100" r="62" fill="${d}"/><circle cx="99" cy="98" r="58" fill="${c}"/>`;
+const greens=(x,y)=>many(16,x,y,17,(a,b)=>`<ellipse cx="${a}" cy="${b}" rx="9" ry="4" fill="${['#2c6b38','#3f8a45','#1f5230'][R(0,3)|0]}" transform="rotate(${R(0,180)|0} ${a} ${b})"/>`);
+const ring=(n,r)=>many(n,100,100,r,(x,y)=>`<circle cx="${x}" cy="${y}" r="6" fill="none" stroke="#8a3f1c" stroke-width="2.4"/>`);
+const food=[
+()=>pool('#c9552a','#a23c1b')+`<path d="M100 38a62 62 0 0 0 0 124q-16-30 0-62t0-62" fill="#efe6cf"/>`+rice(110,70,100,32,['#fff','#fffaf0','#ddd0b0'])+meat([[126,76,10],[140,108,80],[118,132,-20]],'#d98a3d','#f3bd76')+herb(9,126,104,32),
+()=>pool('#efb84c','#d1942e')+`<circle cx="70" cy="68" r="25" fill="#0002" transform="translate(3 5)"/><circle cx="70" cy="68" r="25" fill="#fdf8ea"/><path d="M54 62a18 18 0 0 1 22-11" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>`+greens(131,66)+`<g transform="rotate(-8 100 118)"><path d="M46 118C66 92 112 92 134 114L156 98Q150 118 156 138L134 122C112 144 66 144 46 118" fill="#0003" transform="translate(2 5)"/><path d="M46 118C66 92 112 92 134 114L156 98Q150 118 156 138L134 122C112 144 66 144 46 118" fill="#6f8f98"/><path d="M50 117C70 98 108 97 130 114 104 108 74 108 50 117" fill="#a9c3c7"/><circle cx="62" cy="115" r="3.6" fill="#14251f"/><path d="M76 104q8 14 0 28M92 106q7 12 0 24M107 107q6 11 0 21" stroke="#48656d" stroke-width="2.5" fill="none"/></g>`+herb(7,100,146,12),
+()=>pool('#a9491f','#7f3114')+meat([[78,78,0],[122,74,40],[70,118,-30],[108,112,15],[136,122,80],[100,144,5]],'#6e3018','#a8643c')+many(7,100,100,48,(x,y)=>`<circle cx="${x}" cy="${y}" r="5" fill="#df4a30"/>`)+`<g stroke="#2f6b43" stroke-width="3.4" stroke-linecap="round"><path d="M58 136L144 66"/>${Array.from({length:12},(_,i)=>{const x=64+i*6.6,y=131-i*5.4;return`<path d="M${x} ${y}l-3-12M${x} ${y}l12 2"/>`}).join('')}</g>`,
+()=>pool('#eeb03a','#c98822')+rice(210,100,100,55,['#fff3cf','#f7cf62','#e89a24','#fffbee'])+meat([[82,82,20],[122,92,-30],[96,126,70]],'#7a3519','#b8703f')+ring(9,46)+herb(14,100,100,48)+`<g transform="translate(134 132)" fill="#6b3d1c">${[0,45,90,135,180,225,270,315].map(a=>`<ellipse cx="0" cy="-8" rx="3" ry="8" transform="rotate(${a})"/>`).join('')}<circle r="3" fill="#d9b35f"/></g>`,
+()=>pool('#b4532a','#8a3a18')+meat([[76,86,10],[120,78,50],[112,130,-10]],'#66301b','#9c5c39')+[[100,100],[140,108],[78,124],[96,66]].map(([x,y])=>`<circle cx="${x+1}" cy="${y+3}" r="10" fill="#0003"/><circle cx="${x}" cy="${y}" r="10" fill="#f08a24"/><circle cx="${x}" cy="${y}" r="5" fill="#f9ad52"/>`).join('')+[[60,104],[134,134],[98,148],[142,86]].map(([x,y])=>`<rect x="${x-10}" y="${y-8}" width="20" height="17" rx="6" fill="#f0d588" transform="rotate(20 ${x} ${y})"/>`).join('')+herb(10,100,100,48),
+()=>pool('#a9713a','#83521f')+rice(200,100,100,55,['#d9a765','#c08945','#8d5a28','#ecc78d'])+meat([[74,92,10],[104,74,-20],[92,122,60]],'#5f2d18','#96583a')+ring(6,44)+many(11,134,122,15,(x,y)=>`<rect x="${x}" y="${y}" width="9" height="8" rx="2.5" fill="${['#e0452f','#c9315a','#f4ece0'][R(0,3)|0]}"/>`)+herb(8,130,118,20)];
+
+// Pine and holly corner
+{let g='';for(const[a,n]of[[14,17],[40,15],[72,13]]){g+=`<g transform="rotate(${a})" stroke="#6fa384" stroke-width="2.2" stroke-linecap="round"><path d="M0 0H${n*10}"/>`;for(let i=1;i<n;i++)g+=`<path d="M${i*10} 0l13-${20-i*.7}M${i*10} 0l13 ${20-i*.7}"/>`;g+='</g>'}
+const leaf='M0 0Q8-14 18-10 22-22 34-15 42-24 50-13 60-14 68 0 60 14 50 13 42 24 34 15 22 22 18 10 8 14 0 0';
+for(const a of[2,46,88])g+=`<g transform="translate(34 30) rotate(${a})"><path d="${leaf}" fill="#a5cdb0"/><path d="M0 0H62" stroke="#4c8262" stroke-width="2"/></g>`;
+for(const[x,y]of[[34,28],[48,34],[36,44]])g+=`<circle cx="${x}" cy="${y}" r="8.5" fill="#b32440"/><circle cx="${x-3}" cy="${y-3}" r="2.4" fill="#f3b6bd"/>`;
+$('sp').innerHTML=g}
+let S={g:40,m:10,p:{}};
+try{const s=JSON.parse(localStorage.kajiadoCost||'{}');if(s.g>0)S.g=s.g;if(s.m>=0)S.m=s.m;for(const k in s.p||{})if(P[k]&&s.p[k]>=0)S.p[k]=s.p[k]}catch{}
+const save=()=>{try{localStorage.kajiadoCost=JSON.stringify(S)}catch{}};
+const pr=k=>S.p[k]??P[k][2],f=()=>S.g/40,K=n=>'KSh '+Math.round(n).toLocaleString('en-KE'),N=n=>(+n.toFixed(n<1?2:1)).toLocaleString('en-KE');
+const L=n=>N(n)+(N(n)==='1'?' litre':' litres'),G=n=>n<1000?Math.round(n)+' g':N(n/1000)+' kg';
+const amt=(k,q)=>{q*=f();const u=P[k][1];if(u==='kg'&&q<1)return Math.round(q*1000)+' g';if(u==='litre'&&q<1)return Math.round(q*1000)+' ml';
+ if(k==='milk')return L(q/2);if(k==='spice')return G(q*100);if(k==='coffee')return G(q*100);
+ if(k==='egg')return Math.ceil(q*30)+' eggs';if(k==='jam')return G(q*500);if(k==='gas')return N(q)+' refills';
+ if(k==='bread')return Math.ceil(q)+' loaves';if(k==='coco')return Math.ceil(q)+' tins';if(k==='maize')return Math.ceil(q)+' cobs';if(k==='pine')return Math.ceil(q)+' pieces';if(u==='bunch'){const c=Math.ceil(q);return c+(c>1?' bunches':' bunch')}return u==='litre'?L(q):N(q)+' kg'};
+const dish=x=>Math.round(Object.entries(x.q).reduce((s,[k,q])=>s+q*f()*pr(k),0)),meal=a=>a.reduce((s,x)=>s+dish(x),0),gas=()=>Math.round(GAS*f()*pr('gas')),day=d=>meal(d.b)+meal(d.d)+gas();
+$('days').innerHTML=D.map((d,i)=>`<button${i===3?' class="xmas"':''}><svg viewBox="0 0 200 200" aria-hidden="true"></svg><b>${d.day}</b><strong></strong><small>${d.t}</small></button>`).join('');
+document.querySelectorAll('#days svg').forEach((s,i)=>s.innerHTML=`<ellipse cx="103" cy="108" rx="91" ry="89" fill="#0003"/><circle cx="100" cy="100" r="90" fill="#fffdf6"/><circle cx="100" cy="100" r="84" fill="none" stroke="#c39c48" stroke-width="2.5"/><circle cx="100" cy="100" r="68" fill="#e6dcc3"/>${food[i]()}`);
+const need={gas:GAS*6};for(const d of D)for(const x of[...d.b,...d.d])for(const k in x.q)need[k]=(need[k]||0)+x.q[k];
+$('tb').innerHTML=Object.keys(P).map(k=>{const[n,u,,s]=P[k];return`<tr id="r-${k}"><td>${n}<small>per ${u} · ${s?`<a href="${s[1]}">${s[0]}</a>`:'<span class="est">Estimate</span>'}</small></td><td></td><td><input id="p-${k}" type="number" min="0" step="any" inputmode="decimal" aria-label="Price of ${n} per ${u}"></td><td></td></tr>`}).join('');
+let cur=-1;
+const li=x=>`<li><b>${x.n}<i>${K(dish(x))}</i></b><span>${Object.entries(x.q).map(([k,q])=>P[k][0]+' '+amt(k,q)).join(', ')}</span></li>`;
+const body=()=>{const d=D[cur];$('body').innerHTML=`<div class="top"><p>${d.day} December, ${d.t}</p><h2 id="dt">${K(day(d))}</h2><p>${K(day(d)/S.g)} per person, before the safety margin</p></div><div class="meals"><section><h3>Brunch<span>${K(meal(d.b))}</span></h3><ul>${d.b.map(li).join('')}</ul></section><section><h3>Dinner<span>${K(meal(d.d))}</span></h3><ul>${d.d.map(li).join('')}</ul></section></div><p class="gas">Cooking gas for the day, half a 13 kg refill per 40 people: <b>${K(gas())}</b></p>`};
+const totals=()=>{const f6=D.reduce((s,d)=>s+day(d),0),mg=Math.round(f6*S.m/100);return[f6,mg,f6+mg]};
+const draw=()=>{const[a,mg,t]=totals();$('tot').textContent=K(t);$('sub').textContent=`for ${S.g} ${S.g==1?'person':'people'} over six days, or ${K(t/S.g/6)} each per day. Tap a day for the breakdown.`;
+ document.querySelectorAll('#days strong').forEach((e,i)=>e.textContent=K(day(D[i])));
+ $('bud').innerHTML=D.map(d=>`<div><dt>${d.day}, ${d.t}</dt><dd>${K(day(d))}</dd></div>`).join('')+`<div><dt><b>Six days</b></dt><dd><b>${K(a)}</b></dd></div><div><dt>Safety margin, ${S.m}%</dt><dd>${K(mg)}</dd></div><div class="big"><dt>Total budget</dt><dd>${K(t)}</dd></div>`;
+ for(const k in P){const c=$('r-'+k).cells;c[1].textContent=amt(k,need[k]);c[3].textContent=Math.round(need[k]*f()*pr(k)).toLocaleString('en-KE');$('p-'+k).classList.toggle('ch',k in S.p)}
+ if(dlg.open)body()};
+const fill=()=>{$('g').value=S.g;$('m').value=S.m;for(const k in P)$('p-'+k).value=pr(k)};
+$('g').oninput=e=>{const v=Math.floor(+e.target.value);if(v>0&&v<=500){S.g=v;save();draw()}};
+$('m').oninput=e=>{const v=+e.target.value;if(e.target.value!==''&&v>=0&&v<=100){S.m=v;save();draw()}};
+$('g').onblur=$('m').onblur=fill;
+$('tb').oninput=e=>{const k=e.target.id.slice(2),v=+e.target.value;if(e.target.value===''||!(v>=0))return;if(v===P[k][2])delete S.p[k];else S.p[k]=v;save();draw()};
+$('tb').addEventListener('focusout',fill);
+$('reset').onclick=()=>{S={g:40,m:10,p:{}};save();fill();draw()};
+$('copy').onclick=async e=>{const b=e.target,[a,mg,t]=totals();try{await navigator.clipboard.writeText(`Kajiado Christmas food budget, ${S.g} people\n`+D.map(d=>`${d.day}: ${K(day(d))}`).join('\n')+`\nSix days: ${K(a)}\nSafety margin ${S.m}%: ${K(mg)}\nTotal: ${K(t)}`);b.textContent='Copied'}catch{b.textContent='Copy was blocked'}setTimeout(()=>b.textContent='Copy summary',1800)};
+const show=i=>{cur=i;dlg.className=i===3?'xm':'';body();const p=D[i-1],n=D[i+1];$('prev').disabled=!p;$('next').disabled=!n;$('prev').textContent=p?'‹ '+p.day:'';$('next').textContent=n?n.day+' ›':'';if(!dlg.open)dlg.showModal();dlg.scrollTop=0};
+const route=()=>{const i=D.findIndex(d=>'#'+d.id===location.hash);if(i>=0){if(i!==cur||!dlg.open)show(i)}else if(dlg.open)dlg.close()};
+const go=i=>{show(i);try{location.hash=D[i].id}catch{}};
+document.querySelectorAll('#days button').forEach((b,i)=>b.onclick=()=>go(i));
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);$('x').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',()=>{if(location.hash)try{location.hash=''}catch{}});
+addEventListener('hashchange',route);fill();draw();route();
+}</script></body></html>
